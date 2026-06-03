@@ -1,0 +1,18 @@
+Starting Nmap 7.99SVN ( https://nmap.org ) at 2026-06-03 12:55 -0400
+Nmap scan report for 10.10.10.214
+Host is up (0.045s latency).
+Not shown: 65526 closed tcp ports (conn-refused)
+PORT      STATE SERVICE
+23/tcp    open  telnet
+80/tcp    open  http
+443/tcp   open  https
+5000/tcp  open  upnp
+5001/tcp  open  commplex-link
+6666/tcp  open  irc
+8080/tcp  open  http-proxy
+10100/tcp open  itap-ddtp
+15555/tcp open  cisco-snat
+MAC Address: 00:05:CD:26:46:32 (D&M Holdings)
+
+Nmap done: 1 IP address (1 host up) scanned in 45.70 seconds
+
